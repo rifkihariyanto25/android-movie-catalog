@@ -1,26 +1,26 @@
-# Katalog Film Android
+# Android Movie Catalog
 
-Aplikasi Android yang menampilkan film yang sedang tayang dari The Movie Database (TMDB). Pengguna dapat menyimpan film favorit secara lokal.
+An Android app that shows movies now playing from The Movie Database (TMDB). Users can save favorite movies locally.
 
-## Fitur
+## Features
 
-- Daftar film yang sedang tayang
-- Halaman detail film
-- Daftar film favorit yang tersimpan di perangkat
+- List of movies now playing
+- Movie detail page
+- Favorite movies saved on the device
 
-## Teknologi
+## Tech Stack
 
 - Java (Android, compileSdk 30)
-- Android Networking untuk mengakses API
-- Realm untuk penyimpanan lokal
-- Glide dan Picasso untuk memuat gambar
+- Android Networking for API access
+- Realm for local storage
+- Glide and Picasso for image loading
 
-## Cara Menjalankan
+## Getting Started
 
-1. Buka folder repositori dengan Android Studio.
-2. Tunggu sinkronisasi Gradle selesai.
-3. Jalankan pada emulator atau perangkat Android.
+1. Open the repository folder in Android Studio.
+2. Wait for the Gradle sync to finish.
+3. Run it on an emulator or Android device.
 
-## Catatan
+## Notes
 
-- Aplikasi memerlukan koneksi internet dan kunci API TMDB yang masih aktif.
+- The app requires an internet connection and an active TMDB API key.
